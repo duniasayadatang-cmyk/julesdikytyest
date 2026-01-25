@@ -3,14 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <title>Aura</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="top-bar">
+            <div class="search-wrapper">
+                <svg class="icon search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                <input type="text" class="search-input" placeholder="Search users, hashtags, locations...">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg class="icon bell-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+                </svg>
+                <span class="notification-dot"></span>
+            </button>
+        </div>
+        <div class="filter-bar">
+            <select class="area-selector" aria-label="Select Area">
+                <option value="global" selected>Global</option>
+                <option value="continent">Continent</option>
+                <option value="country">Country</option>
+                <option value="state">State</option>
+                <option value="city">City</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="feed">
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">@jane_doe</span>
+                    <span class="location">San Francisco, CA</span>
+                </div>
+            </div>
+            <p class="post-content">Just enjoying the beautiful sunset at the Golden Gate Bridge! 🌉 #Aura #SanFrancisco</p>
+            <div class="post-actions">
+                <span>❤️</span> <span>💬</span> <span>✈️</span>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">@traveler_mike</span>
+                    <span class="location">Kyoto, Japan</span>
+                </div>
+            </div>
+            <p class="post-content">Exploring the bamboo forest today. The atmosphere is so peaceful. 🎋 #Travel #Japan</p>
+            <div class="post-actions">
+                <span>❤️</span> <span>💬</span> <span>✈️</span>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">@tech_guru</span>
+                    <span class="location">Austin, TX</span>
+                </div>
+            </div>
+            <p class="post-content">Just pushed a new update to my project. Coding all night! 💻 #DevLife</p>
+            <div class="post-actions">
+                <span>❤️</span> <span>💬</span> <span>✈️</span>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">@foodie_sarah</span>
+                    <span class="location">Paris, France</span>
+                </div>
+            </div>
+            <p class="post-content">Best croissant I've ever had. You have to try this place! 🥐 #ParisEats</p>
+            <div class="post-actions">
+                <span>❤️</span> <span>💬</span> <span>✈️</span>
+            </div>
+        </article>
+
+        <article class="post">
+             <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">@alex_global</span>
+                    <span class="location">Global</span>
+                </div>
+            </div>
+            <p class="post-content">Hello world! This is my first post on Aura. Loving the vibe here. 🌍</p>
+            <div class="post-actions">
+                <span>❤️</span> <span>💬</span> <span>✈️</span>
+            </div>
+        </article>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
