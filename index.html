@@ -3,14 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <title>Aura</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="top-header">
+        <div class="header-top-row">
+            <div class="search-container">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" class="search-input" placeholder="Search users, hashtags, locations" aria-label="Search">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg class="heart-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                <span class="notification-dot"></span>
+            </button>
+        </div>
+        <nav class="area-selector">
+            <button class="area-chip active" data-area="city">City</button>
+            <button class="area-chip" data-area="state">State</button>
+            <button class="area-chip" data-area="country">Country</button>
+            <button class="area-chip" data-area="continent">Continent</button>
+            <button class="area-chip" data-area="global">Global</button>
+        </nav>
+    </header>
+
+    <main class="feed">
+        <!-- Dummy Content to demonstrate scrolling -->
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">alex_doe</div>
+                <div class="location">San Francisco, CA</div>
+            </div>
+            <div class="content">
+                Just exploring the city! The vibe here is amazing. #citylife #aura
+            </div>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">sarah_j</div>
+                <div class="location">New York, NY</div>
+            </div>
+            <div class="content">
+                Coffee shops in autumn are the best. ☕🍂 #cozy #autumn
+            </div>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">traveler_mike</div>
+                <div class="location">Tokyo, Japan</div>
+            </div>
+            <div class="content">
+                Sushi for breakfast? Why not. 🍣 #travel #foodie
+            </div>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">nature_lover</div>
+                <div class="location">Yosemite National Park</div>
+            </div>
+            <div class="content">
+                Breathtaking views today. Nature heals. 🌲🏔️ #hiking #nature
+            </div>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">tech_guru</div>
+                <div class="location">Silicon Valley</div>
+            </div>
+            <div class="content">
+                Building the future, one line of code at a time. 💻 #coding #startuplife
+            </div>
+        </article>
+         <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <div class="username">artistic_mind</div>
+                <div class="location">Paris, France</div>
+            </div>
+            <div class="content">
+                Museum hopping all day. So much inspiration. 🎨 #art #paris
+            </div>
+        </article>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
