@@ -2,15 +2,99 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="top-bar">
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <input type="text" placeholder="Search Aura..." class="search-input">
+            </div>
+            <div class="notification-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="badge"></span>
+            </div>
+        </div>
+        <nav class="area-selector">
+            <button class="area-pill active" data-scope="global">Global</button>
+            <button class="area-pill" data-scope="continent">Continent</button>
+            <button class="area-pill" data-scope="country">Country</button>
+            <button class="area-pill" data-scope="state">State</button>
+            <button class="area-pill" data-scope="city">City</button>
+        </nav>
+    </header>
+
+    <main class="feed">
+        <!-- Placeholder Post 1 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="user-avatar" style="background-color: #3b82f6;">JD</div>
+                <div class="user-info">
+                    <span class="username">@johndoe</span>
+                    <span class="timestamp">2m ago</span>
+                    <span class="location">San Francisco, CA</span>
+                </div>
+            </div>
+            <div class="post-content">
+                Just discovered a hidden gem in the Mission District! The coffee here is unreal. ☕️ #CoffeeLover #SF
+            </div>
+            <div class="post-actions">
+                <button class="action-btn">Like</button>
+                <button class="action-btn">Comment</button>
+                <button class="action-btn">Share</button>
+            </div>
+        </article>
+
+        <!-- Placeholder Post 2 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="user-avatar" style="background-color: #10b981;">AS</div>
+                <div class="user-info">
+                    <span class="username">@alicestays</span>
+                    <span class="timestamp">15m ago</span>
+                    <span class="location">Global</span>
+                </div>
+            </div>
+            <div class="post-content">
+                Can't believe how beautiful the sunset is today. Nature never fails to amaze. 🌅
+            </div>
+            <div class="post-actions">
+                <button class="action-btn">Like</button>
+                <button class="action-btn">Comment</button>
+                <button class="action-btn">Share</button>
+            </div>
+        </article>
+
+        <!-- Placeholder Post 3 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="user-avatar" style="background-color: #f59e0b;">MK</div>
+                <div class="user-info">
+                    <span class="username">@mike_hikes</span>
+                    <span class="timestamp">1h ago</span>
+                    <span class="location">Colorado, USA</span>
+                </div>
+            </div>
+            <div class="post-content">
+                Trail update: The path to Crystal Lake is clear but muddy. Bring good boots! 🥾
+            </div>
+            <div class="post-actions">
+                <button class="action-btn">Like</button>
+                <button class="action-btn">Comment</button>
+                <button class="action-btn">Share</button>
+            </div>
+        </article>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
