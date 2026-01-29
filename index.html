@@ -2,15 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="header-top">
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" placeholder="Search users, hashtags, locations..." aria-label="Search">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                <span class="notification-dot"></span>
+            </button>
+        </div>
+        <nav class="area-selector">
+            <ul class="area-list">
+                <li class="area-item active" data-area="city">City</li>
+                <li class="area-item" data-area="state">State</li>
+                <li class="area-item" data-area="country">Country</li>
+                <li class="area-item" data-area="continent">Continent</li>
+                <li class="area-item" data-area="global">Global</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="feed">
+        <!-- Placeholder Feed Items -->
+        <article class="post">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="user-info">
+                    <span class="username">alex_explorer</span>
+                    <span class="location">San Francisco, CA</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>Just discovered this amazing hidden gem in the Mission District! 🌮✨ #SanFrancisco #Foodie</p>
+            </div>
+            <div class="post-actions">
+                <button class="action-btn">Like</button>
+                <button class="action-btn">Comment</button>
+                <button class="action-btn">Share</button>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="user-info">
+                    <span class="username">urban_capture</span>
+                    <span class="location">New York, NY</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>The city lights never cease to amaze me. 🌃🚖 #NYC #NightLife</p>
+            </div>
+            <div class="post-actions">
+                <button class="action-btn">Like</button>
+                <button class="action-btn">Comment</button>
+                <button class="action-btn">Share</button>
+            </div>
+        </article>
+
+        <article class="post">
+             <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="user-info">
+                    <span class="username">nature_whisperer</span>
+                    <span class="location">Yosemite National Park</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>Peace and quiet. exactly what I needed this weekend. 🌲⛰️</p>
+            </div>
+            <div class="post-actions">
+                <button class="action-btn">Like</button>
+                <button class="action-btn">Comment</button>
+                <button class="action-btn">Share</button>
+            </div>
+        </article>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
