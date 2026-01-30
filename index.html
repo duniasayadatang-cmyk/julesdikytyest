@@ -2,15 +2,74 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="top-bar">
+            <div class="search-container">
+                <!-- Search Icon -->
+                <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <input type="text" placeholder="Search users, hashtags, locations" class="search-input">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <!-- Instagram-style Heart Icon -->
+                <svg class="icon heart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12.62 20.81C12.28 20.93 11.72 20.93 11.38 20.81C8.48 19.82 2 15.69 2 8.69001C2 5.60001 4.49 3.10001 7.56 3.10001C9.38 3.10001 10.99 3.98001 12 5.34001C13.01 3.98001 14.63 3.10001 16.44 3.10001C19.51 3.10001 22 5.60001 22 8.69001C22 15.69 15.52 19.82 12.62 20.81Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="notification-badge"></span>
+            </button>
+        </div>
+        <nav class="area-selector">
+            <button class="pill active">City</button>
+            <button class="pill">State</button>
+            <button class="pill">Country</button>
+            <button class="pill">Continent</button>
+            <button class="pill">Global</button>
+        </nav>
+    </header>
+    <main class="feed">
+        <!-- Placeholder content to demonstrate scrolling -->
+        <div class="post-placeholder">
+            <div class="avatar"></div>
+            <div class="lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+        <div class="post-placeholder">
+            <div class="avatar"></div>
+            <div class="lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+        <div class="post-placeholder">
+            <div class="avatar"></div>
+            <div class="lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+         <div class="post-placeholder">
+            <div class="avatar"></div>
+            <div class="lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
