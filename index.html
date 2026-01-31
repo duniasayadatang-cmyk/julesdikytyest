@@ -2,15 +2,67 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="top-bar">
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" placeholder="Search users, hashtags, locations..." aria-label="Search">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+                <span class="notification-dot"></span>
+            </button>
+        </div>
+        <nav class="area-selector" aria-label="Area Selector">
+            <button class="pill active">City</button>
+            <button class="pill">State</button>
+            <button class="pill">Country</button>
+            <button class="pill">Continent</button>
+            <button class="pill">Global</button>
+        </nav>
+    </header>
+
+    <main class="content-feed">
+        <div class="placeholder-card">
+            <div class="card-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <div class="username">alex_doe</div>
+                    <div class="location">San Francisco, CA</div>
+                </div>
+            </div>
+            <div class="card-content">
+                Exploring the city today! The vibes are immaculate. #Aura #CityLife
+            </div>
+        </div>
+         <div class="placeholder-card">
+            <div class="card-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <div class="username">jules_travels</div>
+                    <div class="location">Tokyo, Japan</div>
+                </div>
+            </div>
+            <div class="card-content">
+                Neon lights and late nights.
+            </div>
+        </div>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
