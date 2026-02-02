@@ -2,15 +2,91 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="top-bar">
+            <div class="search-container">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" placeholder="Search Aura..." class="search-input">
+            </div>
+            <div class="notification-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+            </div>
+        </div>
+        <nav class="area-selector">
+            <div class="pill active" data-target="city">City</div>
+            <div class="pill" data-target="state">State</div>
+            <div class="pill" data-target="country">Country</div>
+            <div class="pill" data-target="continent">Continent</div>
+            <div class="pill" data-target="global">Global</div>
+        </nav>
+    </header>
+
+    <main class="feed">
+        <!-- Placeholder content to demonstrate scrolling -->
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="post-info">
+                    <span class="username">alex_doe</span>
+                    <span class="location">San Francisco, CA</span>
+                </div>
+            </div>
+            <div class="post-content">
+                Checking out the new coffee spot downtown! ☕️ #Aura #Coffee
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="post-info">
+                    <span class="username">travel_bug</span>
+                    <span class="location">Kyoto, Japan</span>
+                </div>
+            </div>
+            <div class="post-content">
+                The temples here are absolutely breathtaking in the autumn. 🍁
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="post-info">
+                    <span class="username">tech_guru</span>
+                    <span class="location">Silicon Valley</span>
+                </div>
+            </div>
+            <div class="post-content">
+                Just shipped the new update. Can't wait for everyone to see it! 🚀
+            </div>
+        </article>
+         <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="post-info">
+                    <span class="username">sarah_m</span>
+                    <span class="location">New York, NY</span>
+                </div>
+            </div>
+            <div class="post-content">
+                Central Park run this morning was refreshing. 🏃‍♀️
+            </div>
+        </article>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
