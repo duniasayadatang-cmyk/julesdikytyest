@@ -2,15 +2,79 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="header-top">
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <input type="search" placeholder="Search..." class="search-bar" aria-label="Search">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.31802 6.31802C2.56066 8.07538 2.56066 10.9246 4.31802 12.682L12.0001 20.364L19.682 12.682C21.4393 10.9246 21.4393 8.07538 19.682 6.31802C17.9246 4.56066 15.0754 4.56066 13.318 6.31802L12.0001 7.63605L10.682 6.31802C8.92462 4.56066 6.07538 4.56066 4.31802 6.31802Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        <nav class="area-selector" aria-label="Area Selector">
+            <button class="area-pill active">City</button>
+            <button class="area-pill">State</button>
+            <button class="area-pill">Country</button>
+            <button class="area-pill">Continent</button>
+            <button class="area-pill">Global</button>
+        </nav>
+    </header>
+
+    <main class="feed">
+        <div class="post-placeholder">
+            <div class="post-avatar"></div>
+            <div class="post-lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+        <div class="post-placeholder">
+            <div class="post-avatar"></div>
+            <div class="post-lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+        <div class="post-placeholder">
+            <div class="post-avatar"></div>
+            <div class="post-lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+        <div class="post-placeholder">
+            <div class="post-avatar"></div>
+            <div class="post-lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+        <div class="post-placeholder">
+            <div class="post-avatar"></div>
+            <div class="post-lines">
+                <div class="line short"></div>
+                <div class="line long"></div>
+                <div class="line medium"></div>
+            </div>
+        </div>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
