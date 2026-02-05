@@ -2,15 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="top-bar">
+            <div class="search-container">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" placeholder="Search users, hashtags, locations..." class="search-input">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="heart-icon"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+        </div>
+        <nav class="area-selector">
+            <ul class="pills-container">
+                <li class="pill active" data-target="city">City</li>
+                <li class="pill" data-target="state">State</li>
+                <li class="pill" data-target="country">Country</li>
+                <li class="pill" data-target="continent">Continent</li>
+                <li class="pill" data-target="global">Global</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="feed">
+        <!-- Placeholder content to demonstrate scrolling -->
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">alex_rivera</span>
+                    <span class="location">San Francisco, CA</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>Just discovered this amazing spot in the Mission! The vibes are immaculate. ✨ #SanFrancisco #HiddenGem</p>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">sarah_travels</span>
+                    <span class="location">Tokyo, Japan</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>Night lights in Shinjuku. Never gets old. 🌃 #Tokyo #Travel</p>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">urban_explorer</span>
+                    <span class="location">New York, NY</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>Concrete jungle dreams. 🗽 #NYC #CityLife</p>
+            </div>
+        </article>
+         <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">eco_warrior</span>
+                    <span class="location">Amazon Rainforest</span>
+                </div>
+            </div>
+            <div class="post-content">
+                <p>Protecting the lungs of the earth. 🌳 #Nature #Conservation</p>
+            </div>
+        </article>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
