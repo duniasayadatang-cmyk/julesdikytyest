@@ -2,15 +2,99 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="header-top">
+            <div class="search-container">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" placeholder="Search users, hashtags, locations..." class="search-input">
+            </div>
+            <button class="notification-btn" aria-label="Notifications">
+                <svg class="heart-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+        </div>
+        <nav class="area-selector">
+            <button class="area-pill active" data-target="city">City</button>
+            <button class="area-pill" data-target="state">State</button>
+            <button class="area-pill" data-target="country">Country</button>
+            <button class="area-pill" data-target="continent">Continent</button>
+            <button class="area-pill" data-target="global">Global</button>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Placeholder Feed Content -->
+        <article class="post-card">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="post-info">
+                    <span class="username">user_one</span>
+                    <span class="location">San Francisco, CA</span>
+                </div>
+            </div>
+            <div class="post-body">
+                <p>Exploring the city today! The weather is perfect. ☀️ #Aura #CityLife</p>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="post-info">
+                    <span class="username">traveler_jane</span>
+                    <span class="location">Paris, France</span>
+                </div>
+            </div>
+            <div class="post-body">
+                <p>Just arrived in Paris. The architecture is stunning. 🥐🇫🇷 #Travel #Paris</p>
+            </div>
+        </article>
+
+        <article class="post-card">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="post-info">
+                    <span class="username">tech_guru</span>
+                    <span class="location">Global</span>
+                </div>
+            </div>
+            <div class="post-body">
+                <p>Loving the clean design of this new app. Very intuitive! 📱 #Design #UX</p>
+            </div>
+        </article>
+             <article class="post-card">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="post-info">
+                    <span class="username">nature_lover</span>
+                    <span class="location">Yosemite, CA</span>
+                </div>
+            </div>
+            <div class="post-body">
+                <p>Hiking trails are amazing this time of year. 🌲🏔️</p>
+            </div>
+        </article>
+             <article class="post-card">
+            <div class="post-header">
+                <div class="user-avatar"></div>
+                <div class="post-info">
+                    <span class="username">coffee_addict</span>
+                    <span class="location">Seattle, WA</span>
+                </div>
+            </div>
+            <div class="post-body">
+                <p>Can't start the day without a good brew. ☕️</p>
+            </div>
+        </article>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
