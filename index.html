@@ -2,15 +2,86 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MELODIC KENDANG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <h1>MELODIC KENDANG</h1>
-        <button class="start-button">START HERE</button>
-    </div>
+    <header class="app-header">
+        <div class="header-top">
+            <input type="search" class="search-input" placeholder="Search users, #hashtags, locations...">
+            <button class="notification-btn" aria-label="Notifications">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+            </button>
+        </div>
+        <nav class="area-selector">
+            <button class="area-pill active" data-area="city">City</button>
+            <button class="area-pill" data-area="state">State</button>
+            <button class="area-pill" data-area="country">Country</button>
+            <button class="area-pill" data-area="continent">Continent</button>
+            <button class="area-pill" data-area="global">Global</button>
+        </nav>
+    </header>
+
+    <main class="content-feed">
+        <!-- Placeholder content for scrolling demonstration -->
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User One</span>
+            </div>
+            <p>Just exploring the city! #urbanlife</p>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User Two</span>
+            </div>
+            <p>Loving this new app vibe. Clean and simple.</p>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User Three</span>
+            </div>
+            <p>Anyone up for coffee downtown?</p>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User Four</span>
+            </div>
+            <p>Global connections are amazing.</p>
+        </article>
+        <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User Five</span>
+            </div>
+            <p>Check out this view! 🌆</p>
+        </article>
+         <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User Six</span>
+            </div>
+            <p>Testing the infinite scroll feel...</p>
+        </article>
+         <article class="post">
+            <div class="user-info">
+                <div class="avatar"></div>
+                <span class="username">User Seven</span>
+            </div>
+            <p>This header stays put, right?</p>
+        </article>
+        <div class="feed-end">You're all caught up!</div>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
